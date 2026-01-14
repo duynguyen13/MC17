@@ -1,0 +1,17 @@
+Board Information Report
+Filename     : D:\WORK\Nhiem_vu\MACH_CK\MC17\MC17\PCB1.PcbDoc
+Date         : 1/13/2026
+Time         : 5:03:26 PM
+Time Elapsed : 00:00:00
+
+General
+    Board Size, 1559.843milsx1410mils
+    Components on board, 50
+count : 2
+
+Routing Information
+    Routing completion, 96.43%
+    Connections, 168
+    Connections routed, 162
+    Connections remaining, 6
+count : 4
